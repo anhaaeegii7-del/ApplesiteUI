@@ -1,0 +1,85 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* mainheader */
+#mainheader {
+    width: 1920px;
+    height: 44px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+#appleiconbox {
+    width: 30px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#appleicon {
+    width: 12.97px;
+    height: 15.94px;
+    background-image: url(./images/appleicon.png);
+    background-size: cover;
+}
+
+.search-shopibox {
+    width: 31px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#search {
+    width: 14px;
+    height: 14px;
+    background-image: url(./images/searchbar.png);
+    background-size: cover
+}
+
+#shop {
+    width: 14px;
+    height: 16px;
+    background-size: cover;
+    background-image: url(./images/bagbar.png);
+}
+
+.headertexts {
+    font-style: normal;
+    font-weight: 400;
+}
+
+#headertexts2 {
+    width: 1920px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#headertexts2fonts {
+    width: 675px;
+    height: 20px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* main header ends */
+
+/* main body starts */
+
+#mainbody {
+    width: 1920px;
+    height: 4880px;
+}
+.lilbackground123{
+    width: 1920px;
+    height: 2100px;
+}
