@@ -1,7 +1,10 @@
 * {
     margin: 0px;
     padding: 0px;
+
 }
+
+
 
 /* mainheader */
 #mainheader {
@@ -29,7 +32,7 @@
     background-size: cover;
 }
 
-.search-shopibox {
+.search-shopbox {
     width: 31px;
     height: 44px;
     display: flex;
@@ -93,7 +96,7 @@
     height: 692px;
     display: flex;
     justify-content: center;
-    
+
 }
 
 #lilbackgroundimage1 {
@@ -107,6 +110,7 @@
     background-size: cover;
     background-position: center;
 }
+
 .lilbackground1-2textsframe {
     width: 405px;
     height: 172px;
@@ -118,7 +122,8 @@
     gap: 20px;
 
 }
-.iphone16-hellotexts{
+
+.iphone16-hellotexts {
     width: 405px;
     height: 108px;
     display: flex;
@@ -127,26 +132,30 @@
     align-items: center;
     gap: 16px;
 }
-.fonts16pro{
+
+.fonts16pro {
     height: 60px;
     font-weight: 600;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: 40px;
     color: #F5F5F7;
 }
-.aifonts{
+
+.aifonts {
     font-weight: 400;
     font-size: 24px;
     color: #F5F5F7;
 }
-.buttons{
+
+.buttons {
     width: 207px;
     height: 44px;
     display: flex;
     justify-content: space-between;
 
 }
-.learnmore{
+
+.learnmore {
     height: 44px;
     width: 123px;
     background-color: #0071E3;
@@ -155,7 +164,8 @@
     justify-content: center;
     align-items: center;
 }
-.buy{
+
+.buy {
     width: 68px;
     height: 44px;
     color: #2997FF;
@@ -165,7 +175,8 @@
     align-items: center;
     justify-content: center;
 }
-#lilbackground13{
+
+#lilbackground13 {
     width: 1920px;
     height: 692px;
     background-image: url(./images/solongonappplelosotoiimage.jpg);
@@ -175,32 +186,105 @@
     justify-content: center;
     align-items: end;
 }
-.lmfonts{
+
+.lmfonts {
     color: #FFFFFF;
     font-weight: 400;
     font-size: 16px;
 }
-.bfonts{
+
+.bfonts {
     color: #2997FF;
     font-weight: 400;
     font-size: 16px;
 }
-#lilbackground1-3textframe{
+
+#lilbackground1-3textframe {
     width: 405px;
     height: 164px;
     margin-bottom: 82px;
     display: flex;
-    justify-content: center;
     align-items: center;
     flex-direction: column;
+    gap: 16px;
 }
-#lilbackground1-3text{
+
+#lilbackground1-3text {
     width: 405px;
-    height: 60px;
+    height: 104px;
 }
-#giftmagic{
+
+#giftmagic {
     font-weight: 600;
     font-size: 52px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 12px;
 }
 
+#mktheirholidaycometrue {
+    display: flex;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 24px;
+}
 
+#lilbackground1-3shopgifts {
+    width: 114px;
+    height: 44px;
+    background-color: #0071E3;
+    border-radius: 999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#shopgiftstextinside {
+    color: #FFFFFF;
+}
+
+ /* second main body start */
+
+#secondmainbody {
+    width: 1920px;
+    height: 1764px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+}
+
+.secondbackground {
+    width: 942px;
+    height: 580px;
+}
+#secondbackground1{
+    background-image: url(./images/iPadairlightblue.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#secondbackground2{
+    background-image: url(./images/chihvchtei\ huuhen.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#secondbackground3{
+    background-image: url(./images/har\ tsag.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#secondbackground4{
+    background-image: url(./images/macbook\ air.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#secondbackground5{
+    background-image: url(./images/gartai2utas.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#secondbackground6{
+    background-image: url(./images/apple\ visa\ card.jpg);
+    background-size: cover;
+    background-position: center;
+}
