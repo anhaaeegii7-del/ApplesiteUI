@@ -79,7 +79,128 @@
     width: 1920px;
     height: 4880px;
 }
-.lilbackground123{
+
+.lilbackground123 {
     width: 1920px;
     height: 2100px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
+
+.lilbackground1-2 {
+    width: 1920px;
+    height: 692px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+#lilbackgroundimage1 {
+    background-image: url(./images/darkbackground.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#lilbackgroundimage2 {
+    background-image: url(./images/backgroundimageiphone16light.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.lilbackground1-2textsframe {
+    width: 405px;
+    height: 172px;
+    display: flex;
+    justify-content: center;
+    margin-top: 55px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+.iphone16-hellotexts{
+    width: 405px;
+    height: 108px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.fonts16pro{
+    height: 60px;
+    font-weight: 600;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+    color: #F5F5F7;
+}
+.aifonts{
+    font-weight: 400;
+    font-size: 24px;
+    color: #F5F5F7;
+}
+.buttons{
+    width: 207px;
+    height: 44px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.learnmore{
+    height: 44px;
+    width: 123px;
+    background-color: #0071E3;
+    border-radius: 999px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buy{
+    width: 68px;
+    height: 44px;
+    color: #2997FF;
+    border-radius: 999px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#lilbackground13{
+    width: 1920px;
+    height: 692px;
+    background-image: url(./images/solongonappplelosotoiimage.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.lmfonts{
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+}
+.bfonts{
+    color: #2997FF;
+    font-weight: 400;
+    font-size: 16px;
+}
+#lilbackground1-3textframe{
+    width: 405px;
+    height: 164px;
+    margin-bottom: 82px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#lilbackground1-3text{
+    width: 405px;
+    height: 60px;
+}
+#giftmagic{
+    font-weight: 600;
+    font-size: 52px;
+}
+
+
