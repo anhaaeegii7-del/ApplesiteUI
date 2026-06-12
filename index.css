@@ -243,14 +243,15 @@
     color: #FFFFFF;
 }
 
- /* second main body start */
+/* second main body start */
 
 #secondmainbody {
     width: 1920px;
     height: 1764px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
+    margin-top: 12px;
+    padding-left: 12px;
 
 }
 
@@ -258,33 +259,63 @@
     width: 942px;
     height: 580px;
 }
-#secondbackground1{
+
+#secondbackground1 {
     background-image: url(./images/iPadairlightblue.jpg);
     background-size: cover;
     background-position: center;
 }
-#secondbackground2{
+
+#secondbackground2 {
     background-image: url(./images/chihvchtei\ huuhen.jpg);
     background-size: cover;
     background-position: center;
 }
-#secondbackground3{
+
+#secondbackground3 {
     background-image: url(./images/har\ tsag.jpg);
     background-size: cover;
     background-position: center;
+    display: flex;
+    justify-content: center;
+
 }
-#secondbackground4{
+
+#secondbackground4 {
     background-image: url(./images/macbook\ air.jpg);
     background-size: cover;
     background-position: center;
 }
-#secondbackground5{
+
+#secondbackground5 {
     background-image: url(./images/gartai2utas.jpg);
     background-size: cover;
     background-position: center;
 }
-#secondbackground6{
+
+#secondbackground6 {
     background-image: url(./images/apple\ visa\ card.jpg);
     background-size: cover;
     background-position: center;
+}
+
+#textsmainframe {
+    width: 322px;
+    height: 146px;
+    margin-top: 58px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+.textframe{
+    width: 322px;
+    height: 90px;
+
+}
+.lm-buyframe{
+    width: 199px;
+    height: 40px;
 }
